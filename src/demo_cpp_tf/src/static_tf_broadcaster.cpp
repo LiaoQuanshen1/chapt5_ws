@@ -12,6 +12,7 @@ public:
     {
         // 创建静态坐标变换广播器
         static_broadcaster_ = std::make_shared<tf2_ros::StaticTransformBroadcaster>(this);
+        // 发布一次静态变换（静态 TF 只需发布一次，靠延迟话题缓存）
         this->publish_static_transform();
     }
     void publish_static_transform()
