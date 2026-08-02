@@ -25,6 +25,8 @@ setup(
     entry_points={
         'console_scripts': [
             'static_tf_broadcaster = demo_python_tf.static_tf_broadcaster:main',
+            'dinamic_tf_broadcaster = demo_python_tf.dinamic_tf_broadcaster:main',
+            'tf_litsener = demo_python_tf.tf_litsener:main',
         ],
     },
 )
